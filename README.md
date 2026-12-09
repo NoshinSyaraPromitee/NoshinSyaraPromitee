@@ -1,6 +1,6 @@
 <!-- ═══════════════ ONCE UPON A TIME ═══════════════ -->
 <p align="center">
-  <img src="./assets/fairytale-banner.svg" width="100%" alt="A dragon flies past a moonlit castle — Noshin Syara Promitee"/>
+  <img src="fairytale-banner.svg" width="100%" alt="A dragon flies past a moonlit castle — Noshin Syara Promitee"/>
 </p>
 
 <p align="center">
