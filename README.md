@@ -1,51 +1,62 @@
-<!-- ═══════════════ BOOT SEQUENCE ═══════════════ -->
+<!-- ═══════════════ ONCE UPON A TIME ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:050816,55:0B1530,100:3B82F6&height=230&section=header&text=NOSHIN%20SYARA%20PROMITEE&fontSize=40&fontColor=E0E7FF&fontAlign=50&fontAlignY=42&stroke=3B82F6&strokeWidth=1&desc=mission%20control%20%2F%2F%20station%20NoshinSyaraPromitee&descSize=15&descAlignY=64&descColor=93C5FD&animation=twinkling"/>
-</p>
-
-<p align="left">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=16&duration=2200&pause=500&color=93C5FD&multiline=true&repeat=false&width=760&height=150&lines=%3E+establishing+uplink+to+station+NoshinSyaraPromitee...+%5BOK%5D;%3E+loading+profile%3A+Noshin+Syara+Promitee+%5BOK%5D;%3E+role%3A+Full-Stack+Dev+%2F+AI-ML+%2F+AR-VR+%2F+Robotics;%3E+base%3A+Islamic+University+of+Technology%2C+Gazipur;%3E+status%3A+ONLINE+%E2%80%94+open+to+opportunities_"/>
+  <img src="./assets/fairytale-banner.svg" width="100%" alt="A dragon flies past a moonlit castle — Noshin Syara Promitee"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/NoshinSyaraPromitee"><img src="https://img.shields.io/badge/GITHUB-050816?style=flat-square&logo=github&logoColor=93C5FD"/></a>
-  <a href="https://noshinsyarapromitee.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-050816?style=flat-square&logo=vercel&logoColor=93C5FD"/></a>
-  <a href="https://linkedin.com/in/noshin-syara-promitee"><img src="https://img.shields.io/badge/LINKEDIN-050816?style=flat-square&logo=linkedin&logoColor=93C5FD"/></a>
-  <a href="https://kaggle.com/noshinsyarapromitee"><img src="https://img.shields.io/badge/KAGGLE-050816?style=flat-square&logo=kaggle&logoColor=93C5FD"/></a>
-  <a href="mailto:noshinsyarapromitee848@gmail.com"><img src="https://img.shields.io/badge/TRANSMIT-050816?style=flat-square&logo=gmail&logoColor=93C5FD"/></a>
-  <img src="https://komarev.com/ghpvc/?username=NoshinSyaraPromitee&color=3b82f6&style=flat-square&label=SIGNALS+RECEIVED"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=600&size=17&duration=2600&pause=700&color=E8B04B&center=true&vCenter=true&multiline=true&repeat=false&width=760&height=170&lines=Once+upon+a+time%2C+in+a+kingdom+called+Gazipur...;there+lived+a+maiden+named+Noshin+Syara+Promitee.;She+wove+spells+in+Full-Stack%2C+AI-ML%2C+AR-VR+%26+Robotics%2C;studying+the+ancient+arts+at+the+Islamic+University+of+Technology%2C;and+her+door+stood+open+to+new+quests+%E2%9C%A6"/>
 </p>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/NoshinSyaraPromitee"><img src="https://img.shields.io/badge/THE%20CASTLE-24123F?style=for-the-badge&logo=github&logoColor=E8B04B"/></a>
+  <a href="https://noshinsyarapromitee.vercel.app/"><img src="https://img.shields.io/badge/ENCHANTED%20GALLERY-24123F?style=for-the-badge&logo=vercel&logoColor=E8B04B"/></a>
+  <a href="https://linkedin.com/in/noshin-syara-promitee"><img src="https://img.shields.io/badge/ROYAL%20COURT-24123F?style=for-the-badge&logo=linkedin&logoColor=E8B04B"/></a>
+  <a href="https://kaggle.com/noshinsyarapromitee"><img src="https://img.shields.io/badge/ORACLE%27S%20WELL-24123F?style=for-the-badge&logo=kaggle&logoColor=E8B04B"/></a>
+  <a href="mailto:noshinsyarapromitee848@gmail.com"><img src="https://img.shields.io/badge/SEND%20A%20RAVEN-24123F?style=for-the-badge&logo=gmail&logoColor=E8B04B"/></a>
+</p>
 
-## `01` CREW MANIFEST
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NoshinSyaraPromitee&color=B4567A&style=flat-square&label=TRAVELLERS+WHO+WANDERED+IN"/>
+</p>
+
+<p align="center">✦ ˚ · ☾ · ˚ ✦ ˚ · ☆ · ˚ ✦</p>
+
+## 📜 Chapter I — The Heroine's Tale
 
 ```yaml
-crew_member:   Noshin Syara Promitee
-station:       NoshinSyaraPromitee
-academy:       Islamic University of Technology — B.Sc. CSE (2023–2027)
-current_post:  AR/VR Intern @ Battery Low Interactive
-past_mission:  Frontend Intern @ Kryzotech (React · TypeScript · Tailwind)
-specialties:   [full-stack systems, machine learning, XR worlds, robotics]
-research:      [ML for resume classification, AI & LLMs in mental health]
-off_duty:      [stargazing, writing sci-fi, karate]
+heroine:        Noshin Syara Promitee
+realm:          Gazipur, Bangladesh
+academy:        Islamic University of Technology — B.Sc. CSE (2023–2027)
+present_quest:  AR/VR Intern @ Battery Low Interactive
+past_quest:     Frontend Intern @ Kryzotech (React · TypeScript · Tailwind)
+magic_schools:  [full-stack sorcery, machine learning, XR realms, robotics]
+scrolls_penned: [ML for resume classification, AI & LLMs in mental health]
+by_moonlight:   [stargazing, writing sci-fi, karate]
 ```
 
-## `02` ONBOARD SYSTEMS
+## 🔮 Chapter II — The Enchanted Spellbook
 
 <details open>
-<summary><b>expand system modules</b></summary>
+<summary><b>✨ open the spellbook</b></summary>
 <br/>
 
-| module | loaded |
+| spell school | incantations |
 |:--|:--|
-| `lang.core` | <img src="https://skillicons.dev/icons?i=java,python,ts,js,go,dart,cpp,c"/> |
-| `interface.render` | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,flutter,figma"/> |
-| `server.engine` | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,django"/> |
-| `data.storage` | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres"/> |
-| `neural.net` | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn"/> |
-| `xr.reality` | <img src="https://skillicons.dev/icons?i=unity,unreal"/> |
-| `ground.ops` | <img src="https://skillicons.dev/icons?i=git,github,docker,cloudflare,vercel,linux,latex"/> |
+| `ancient tongues` | <img src="https://skillicons.dev/icons?i=java,python,ts,js,go,dart,cpp,c"/> |
+| `illusion weaving` | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,flutter,figma"/> |
+| `castle foundations` | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,django"/> |
+| `treasure vaults` | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres"/> |
+| `oracle's mind` | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn"/> |
+| `portals to other worlds` | <img src="https://skillicons.dev/icons?i=unity,unreal"/> |
+| `royal guild tools` | <img src="https://skillicons.dev/icons?i=git,github,docker,cloudflare,vercel,linux,latex"/> |
 
 </details>
 
+<p align="center">✦ ˚ · ☾ · ˚ ✦ ˚ · ☆ · ˚ ✦</p>
+
+<p align="center"><i>...and the story is still being written.</i></p>
+
+<!-- ═══════════════ THE END (for now) ═══════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2A97E,40:B4567A,100:0E0A2B&height=120&section=footer"/>
+</p>
